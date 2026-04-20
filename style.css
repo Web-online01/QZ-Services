@@ -1,0 +1,144 @@
+/* Custom Styles for QZ Services */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap');
+
+:root {
+  --primary: #8a2be2;
+  --primary-dark: #4b0082;
+  --accent: #d946ef;
+  --bg-dark: #0a0a0f;
+  --text-main: #f3e8ff;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, .cyber-font {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(15, 10, 25, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(138, 43, 226, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-nav {
+  background: rgba(10, 10, 15, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(217, 70, 239, 0.2);
+}
+
+/* Cyber Button Styling */
+.cyber-button {
+  position: relative;
+  background: linear-gradient(45deg, var(--primary-dark), var(--primary));
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 1px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  z-index: 1;
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 0 15px rgba(138, 43, 226, 0.4);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.cyber-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, var(--accent), var(--primary));
+  z-index: -1;
+  transition: all 0.3s ease;
+  opacity: 0;
+}
+
+.cyber-button:hover::before {
+  opacity: 1;
+}
+
+.cyber-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(217, 70, 239, 0.6);
+}
+
+/* Discord Specific Card */
+.discord-card {
+  background: linear-gradient(135deg, rgba(88, 101, 242, 0.2), rgba(138, 43, 226, 0.1));
+  border: 1px solid rgba(88, 101, 242, 0.5);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.discord-card:hover {
+  box-shadow: 0 0 30px rgba(88, 101, 242, 0.4);
+  transform: scale(1.02);
+  border-color: rgba(88, 101, 242, 0.8);
+}
+
+/* Animated Text Gradient */
+.text-gradient {
+  background: linear-gradient(to right, #e879f9, #c084fc, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glowing Elements */
+.glow-text {
+  text-shadow: 0 0 10px rgba(217, 70, 239, 0.5), 0 0 20px rgba(138, 43, 226, 0.3);
+}
+
+/* Page Transitions */
+.page-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #4b0082;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8a2be2;
+}
+
+#particles-js {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  pointer-events: none;
+}

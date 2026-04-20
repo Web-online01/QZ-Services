@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | QZ Services</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        qz: {
+                            purple: '#8a2be2',
+                            dark: '#4b0082',
+                            accent: '#d946ef',
+                            bg: '#0a0a0f'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased selection:bg-fuchsia-500 selection:text-white flex flex-col min-h-screen">
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Hero Background Image (Fixed) -->
+    <div class="fixed top-0 left-0 w-full h-full z-[-1] opacity-20 bg-cover bg-center" style="background-image: url('assets/hero_bg.png');"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav fixed w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-qz-purple to-qz-accent flex items-center justify-center font-bold text-xl shadow-[0_0_15px_rgba(217,70,239,0.5)]">
+                        QZ
+                    </div>
+                    <span class="cyber-font text-2xl font-bold tracking-wider text-white">
+                        SERVICES
+                    </span>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium transition-colors">Home</a>
+                        <a href="shop.html" class="text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium transition-colors">Shop</a>
+                        <a href="contact.html" class="text-white hover:text-fuchsia-400 px-3 py-2 rounded-md font-medium transition-colors border-b-2 border-fuchsia-500">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="relative pt-32 pb-20 z-10 flex-grow flex items-center justify-center">
+        <div class="max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 page-fade-in">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+                
+                <!-- Left Column (Info) -->
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">
+                        GET IN <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-fuchsia-500">TOUCH</span>
+                    </h1>
+                    <p class="text-gray-400 text-lg mb-8">
+                        Have a question about our products? Need support setting up your purchase? We're here to help 24/7. Use the form or join our Discord server for instant support.
+                    </p>
+                    
+                    <!-- Discord Card -->
+                    <a href="https://discord.gg/ZtzCRwARYC" target="_blank" class="discord-card flex items-center gap-6 p-6 mb-8 group">
+                        <div class="w-16 h-16 rounded-full bg-[#5865F2]/20 flex items-center justify-center text-[#5865F2] group-hover:scale-110 transition-transform duration-300">
+                            <i class="fa-brands fa-discord text-4xl"></i>
+                        </div>
+                        <div class="text-left flex-1">
+                            <h3 class="text-xl font-bold text-white mb-1">Live Support on Discord</h3>
+                            <div class="text-sm text-purple-200">
+                                Fastest response time. Talk to admins.
+                            </div>
+                        </div>
+                        <div class="text-gray-400 group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </a>
+
+                    <!-- Other Contact Info -->
+                    <div class="glass p-6 rounded-2xl flex items-center gap-4 border border-purple-500/20">
+                        <div class="w-12 h-12 rounded-full bg-purple-900/50 text-fuchsia-400 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold text-white">Email Us</div>
+                            <div class="text-gray-400 text-sm">support@qzservices.com</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column (Form) -->
+                <div class="glass p-8 rounded-2xl border border-purple-500/30 relative overflow-hidden">
+                    <!-- Decor -->
+                    <div class="absolute -top-20 -right-20 w-40 h-40 bg-fuchsia-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20"></div>
+                    <div class="absolute -bottom-20 -left-20 w-40 h-40 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20"></div>
+
+                    <h2 class="text-2xl font-bold mb-6 cyber-font text-white relative z-10">Send a Message</h2>
+                    
+                    <form class="space-y-4 relative z-10" onsubmit="event.preventDefault(); alert('Message feature available soon! Please use Discord.');">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-400 mb-1">Display Name</label>
+                                <input type="text" class="w-full bg-[#130c24] border border-purple-900/50 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-fuchsia-500 focus:ring-1 focus:ring-fuchsia-500 transition-colors" placeholder="John Doe" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-400 mb-1">Email Address</label>
+                                <input type="email" class="w-full bg-[#130c24] border border-purple-900/50 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-fuchsia-500 focus:ring-1 focus:ring-fuchsia-500 transition-colors" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-1">Subject</label>
+                            <input type="text" class="w-full bg-[#130c24] border border-purple-900/50 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-fuchsia-500 focus:ring-1 focus:ring-fuchsia-500 transition-colors" placeholder="How can we help?" required>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-1">Message</label>
+                            <textarea rows="4" class="w-full bg-[#130c24] border border-purple-900/50 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-fuchsia-500 focus:ring-1 focus:ring-fuchsia-500 transition-colors resize-none" placeholder="Your specific query here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="cyber-button w-full mt-4 py-4 flex justify-center items-center gap-2">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-purple-900/50 bg-[#0a0a0f]/80 backdrop-blur-md relative z-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-qz-purple to-qz-accent flex items-center justify-center font-bold text-xs">QZ</div>
+                <span class="text-gray-400 font-medium">&copy; 2026 QZ Services. All rights reserved.</span>
+            </div>
+            <div class="flex gap-4">
+                <a href="https://discord.gg/ZtzCRwARYC" class="text-gray-400 hover:text-[#5865F2] transition-colors"><i class="fa-brands fa-discord text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Particles.js setup -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

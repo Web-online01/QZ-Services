@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | QZ Services</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        qz: {
+                            purple: '#8a2be2',
+                            dark: '#4b0082',
+                            accent: '#d946ef',
+                            bg: '#0a0a0f'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased selection:bg-fuchsia-500 selection:text-white">
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Hero Background Image (Fixed) -->
+    <div class="fixed top-0 left-0 w-full h-full z-[-1] opacity-20 bg-cover bg-center" style="background-image: url('assets/hero_bg.png');"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav fixed w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-qz-purple to-qz-accent flex items-center justify-center font-bold text-xl shadow-[0_0_15px_rgba(217,70,239,0.5)]">
+                        QZ
+                    </div>
+                    <span class="cyber-font text-2xl font-bold tracking-wider text-white">
+                        SERVICES
+                    </span>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium transition-colors">Home</a>
+                        <a href="shop.html" class="text-white hover:text-fuchsia-400 px-3 py-2 rounded-md font-medium transition-colors border-b-2 border-fuchsia-500">Shop</a>
+                        <a href="contact.html" class="text-gray-300 hover:text-white px-3 py-2 rounded-md font-medium transition-colors">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="relative pt-32 pb-20 z-10 min-h-screen">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 page-fade-in">
+            
+            <!-- Shop Header -->
+            <div class="text-center mb-16 mt-8">
+                <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-fuchsia-500">FEATURED</span> PRODUCTS
+                </h1>
+                <p class="text-gray-400 max-w-2xl mx-auto text-lg">Browse our selection of premium software solutions. High quality, undetectable and frequently updated.</p>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Product Card 1 -->
+                <div class="glass rounded-2xl overflow-hidden border border-purple-500/30 group hover:-translate-y-2 transition-all duration-300 hover:shadow-[0_0_30px_rgba(138,43,226,0.3)]">
+                    <div class="relative h-60 overflow-hidden bg-[#130c24] flex items-center justify-center p-6">
+                        <!-- Background glow inside card -->
+                        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-purple-900/50"></div>
+                        <img src="assets/product.png" alt="QZ Product" class="w-full h-full object-contain relative z-10 group-hover:scale-110 transition-transform duration-500 drop-shadow-[0_0_15px_rgba(217,70,239,0.5)]">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-2xl font-bold cyber-font text-white group-hover:text-fuchsia-400 transition-colors">FiveM Software</h3>
+                            <span class="px-3 py-1 bg-purple-900/60 text-fuchsia-300 text-xs font-bold rounded-full border border-purple-500/50 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span> UNDETECTED
+                            </span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-6 border-b border-gray-700/50 pb-4">Premium FiveM modifications with advanced features for complete domination.</p>
+                        
+                        <ul class="text-sm text-gray-300 mb-6 space-y-2">
+                            <li><i class="fa-solid fa-check text-green-400 mr-2"></i> Streamproof ESP & Aimbot</li>
+                            <li><i class="fa-solid fa-check text-green-400 mr-2"></i> Auto-Updater Included</li>
+                            <li><i class="fa-solid fa-check text-green-400 mr-2"></i> Built-in Spoofer</li>
+                        </ul>
+                        
+                        <div class="flex justify-between items-center mt-auto">
+                            <div class="text-2xl font-bold text-white">€29<span class="text-sm font-normal text-gray-400">/mo</span></div>
+                            <button class="cyber-button text-sm py-2 px-6">Purchase</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="glass rounded-2xl overflow-hidden border border-purple-500/30 group hover:-translate-y-2 transition-all duration-300 hover:shadow-[0_0_30px_rgba(138,43,226,0.3)]">
+                    <div class="relative h-60 overflow-hidden bg-[#130c24] flex items-center justify-center p-6">
+                        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-purple-900/50"></div>
+                        <img src="assets/product.png" alt="QZ Lite" class="w-full h-full object-contain relative z-10 group-hover:scale-110 transition-transform duration-500 hue-rotate-[45deg] drop-shadow-[0_0_15px_rgba(217,70,239,0.5)]">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-2xl font-bold cyber-font text-white group-hover:text-fuchsia-400 transition-colors">Optimize Software</h3>
+                            <span class="px-3 py-1 bg-purple-900/60 text-fuchsia-300 text-xs font-bold rounded-full border border-purple-500/50 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span> PERFORMANCE
+                            </span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-6 border-b border-gray-700/50 pb-4">Boost your FPS, reduce latency, and fully optimize your PC for peak gaming performance.</p>
+                        
+                        <ul class="text-sm text-gray-300 mb-6 space-y-2">
+                            <li><i class="fa-solid fa-check text-green-400 mr-2"></i> Deep Registry Tweaks</li>
+                            <li><i class="fa-solid fa-check text-green-400 mr-2"></i> Unpark Cores & RAM Clear</li>
+                            <li><i class="fa-solid fa-check text-green-400 mr-2"></i> Noticeable FPS Boost</li>
+                        </ul>
+                        
+                        <div class="flex justify-between items-center mt-auto">
+                            <div class="text-2xl font-bold text-white">€15<span class="text-sm font-normal text-gray-400">/life</span></div>
+                            <button class="cyber-button text-sm py-2 px-6">Purchase</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 (Lifetime) -->
+                <div class="glass rounded-2xl overflow-hidden border border-purple-500 group hover:-translate-y-2 transition-all duration-300 hover:shadow-[0_0_40px_rgba(217,70,239,0.4)] relative">
+                    <!-- Badge -->
+                    <div class="absolute top-4 right-[-30px] bg-gradient-to-r from-fuchsia-500 to-purple-600 text-white text-xs font-bold px-10 py-1 rotate-45 z-20 shadow-lg">
+                        BEST VALUE
+                    </div>
+                    
+                    <div class="relative h-60 overflow-hidden bg-[#130c24] flex items-center justify-center p-6">
+                        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-fuchsia-900/40"></div>
+                        <img src="assets/product.png" alt="QZ Lifetime" class="w-full h-full object-contain relative z-10 group-hover:scale-110 transition-transform duration-500 brightness-125 drop-shadow-[0_0_25px_rgba(255,255,255,0.4)]">
+                    </div>
+                    <div class="p-6 relative">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-2xl font-bold cyber-font text-white group-hover:text-fuchsia-400 transition-colors">Modified Source Code</h3>
+                            <span class="px-3 py-1 bg-purple-900/60 text-fuchsia-300 text-xs font-bold rounded-full border border-purple-500/50 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span> VIP ROOT
+                            </span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-6 border-b border-gray-700/50 pb-4">Full access to our heavily modified source code. Build your own branded cheat undetected.</p>
+                        
+                        <ul class="text-sm text-gray-300 mb-6 space-y-2">
+                            <li><i class="fa-solid fa-check text-green-400 mr-2"></i> Clean, Documented C++ Base</li>
+                            <li><i class="fa-solid fa-check text-green-400 mr-2"></i> Driver Bypass Logic Included</li>
+                            <li><i class="fa-solid fa-check text-green-400 mr-2"></i> Setup & Build Support</li>
+                        </ul>
+                        
+                        <div class="flex justify-between items-center mt-auto">
+                            <div class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 to-purple-400">€299<span class="text-sm font-normal text-gray-400">/once</span></div>
+                            <button class="cyber-button text-sm py-2 px-6 shadow-[0_0_15px_rgba(217,70,239,0.5)]">Purchase Source</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-purple-900/50 bg-[#0a0a0f]/80 backdrop-blur-md relative z-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-qz-purple to-qz-accent flex items-center justify-center font-bold text-xs">QZ</div>
+                <span class="text-gray-400 font-medium">&copy; 2026 QZ Services. All rights reserved.</span>
+            </div>
+            <div class="flex gap-4">
+                <a href="https://discord.gg/ZtzCRwARYC" class="text-gray-400 hover:text-[#5865F2] transition-colors"><i class="fa-brands fa-discord text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Particles.js setup -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
